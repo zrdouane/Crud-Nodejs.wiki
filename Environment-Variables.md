@@ -8,6 +8,6 @@ The project uses the following environment variables:
 To set the environment variables, create a `.env` file in the project directory and add the following lines:
 
 ```
-MONGODB_URI=mongodb://localhost/crud-nodejs
+MONGODB_URI=<here>
 PORT=3000
 ```
