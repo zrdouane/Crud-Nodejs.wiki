@@ -12,5 +12,3 @@ To install the project dependencies, run the following command in the project di
 ```
 npm install
 ```
-
-# ## ### ## # 
