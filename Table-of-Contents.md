@@ -1,6 +1,6 @@
 ## Table of Contents
 
-- [Dependencies](#dependencies)
+- [Dependencies](https://github.com/zrdouane/Crud-Nodejs/wiki/Dependencies)
 - [Environment Variables](#environment-variables)
 - [API Endpoints](#api-endpoints)
 - [Contributing](#contributing)
